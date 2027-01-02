@@ -4,8 +4,8 @@
 
 [Website](https://www.owalab.tech/) · [Issues](https://github.com/scncvk19/maintenance.vik/issues) · [Discord](https://discord.gg/VQhcZdJWTX)
 
-<p><img src="https://www.owalab.tech/images/projects/maintenance-vik/Dashboard.png" alt="maintenance.vik – Übersicht mit Assets und anstehenden Aufgaben" width="850"></p>
-<p><img src="https://www.owalab.tech/images/projects/maintenance-vik/Finanzen.png" alt="maintenance.vik – Finanzübersicht" width="850"></p>
+<p><img src="docs/images/dashboard.png" alt="maintenance.vik – Übersicht mit Assets und anstehenden Aufgaben" width="850"></p>
+<p><img src="docs/images/finanzen.png" alt="maintenance.vik – Finanzübersicht" width="850"></p>
 
 **Version:** `1.0.0-rc.1`  
 **Status:** Release Candidate – functional acceptance tests completed successfully.
@@ -75,12 +75,9 @@ Der Stand ist für die Veröffentlichung des Quellcodes vorbereitet. `v1.0.0` is
 
 ### Noch vor `v1.0.0`
 
-Vor dem finalen Release sind noch zwei gezielte Sicherheits-Härtungen vorgesehen:
-
-- **Next.js aktualisieren:** von `16.3.4` auf mindestens `16.3.6` oder eine neuere geprüfte Version.
 - **Druckansicht des Steuerbereichs härten:** benutzereditierbare Texte in der Checklisten-/Druckfunktion vor der Ausgabe über `document.write()` HTML-sicher escapen, um eine mögliche Script-/HTML-Injection zu vermeiden.
 
-Nach diesen Änderungen werden die Frontend-, Docker- und Funktionstests erneut ausgeführt.
+Nach dieser Änderung werden die Frontend-, Docker- und Funktionstests erneut ausgeführt.
 
 ## Architektur
 
@@ -427,12 +424,9 @@ The source tree is prepared for public release. A final `v1.0.0` release tag has
 
 ### Still planned before `v1.0.0`
 
-Two targeted security-hardening tasks remain before the final release:
-
-- **Update Next.js:** from `16.3.4` to at least `16.3.6` or a newer verified version.
 - **Harden the tax-area print view:** HTML-escape user-editable checklist/print values before passing them to `document.write()` to prevent possible script/HTML injection.
 
-Frontend, Docker and functional tests will be run again after these changes.
+Frontend, Docker and functional tests will be run again after this change.
 
 ## Architecture
 
